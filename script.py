@@ -1,4 +1,4 @@
-def bonjour(nom="Obi-Wan"):
+def bonjour(nom="François"):
     print(f"Bonjour {nom} !")
 
 bonjour("Luke")

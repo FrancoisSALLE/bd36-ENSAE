@@ -1,0 +1,101 @@
+﻿Nom,Prénom,Age,Sexe,Mode,UE1,UE2,UE3,UE4,UE5,UE6,Moyenne,Résultat,Mention
+Mercier,Lou,21,Femme,Formation initiale,3.0,7.0,8.0,8.0,7.0,4.5,6.25,Recalé,Aucune
+Roussel,Sacha,20,Homme,Formation initiale,6.5,9.0,3.5,7.5,5.5,6.0,6.33,Recalé,Aucune
+Laurent,Jade,21,Femme,Apprentissage,12.5,14.0,17.0,15.5,17.5,16.5,15.5,Admis,Bien
+Muller,Eva,21,Femme,Formation initiale,6.5,9.0,6.5,7.5,5.5,6.0,6.83,Recalé,Aucune
+Morel,Raphaël,20,Homme,Apprentissage,10.5,13.5,9.5,13.5,11.5,14.0,12.08,Admis,Assez bien
+Nicolas,Victor,21,Homme,Formation initiale,16.0,18.0,16.0,12.0,14.5,12.5,14.83,Admis,Bien
+Fontaine,Manon,21,Femme,Formation initiale,12.0,15.5,14.0,11.5,11.0,13.0,12.83,Admis,Assez bien
+Richard,Louis,19,Homme,Formation initiale,5.0,6.0,7.5,9.0,8.0,3.0,6.42,Recalé,Aucune
+Morel,Nolan,19,Homme,Apprentissage,17.0,16.5,17.0,19.5,13.0,15.5,16.42,Admis,Très bien
+Lambert,Ethan,19,Homme,Apprentissage,16.0,12.0,17.5,16.0,16.5,14.0,15.33,Admis,Bien
+Roux,Léa,19,Femme,Formation initiale,17.0,17.5,16.0,16.0,16.0,14.0,16.08,Admis,Très bien
+Faure,Gabriel,21,Homme,Apprentissage,6.0,6.0,6.5,8.0,4.0,6.0,6.08,Recalé,Aucune
+Leroy,Mila,21,Femme,Formation initiale,8.5,4.5,4.5,6.5,7.5,6.0,6.25,Recalé,Aucune
+Bonnet,Simon,19,Homme,Apprentissage,20.0,20.0,20.0,19.5,20.0,18.0,19.58,Admis,Excellent
+Masson,Enzo,20,Homme,Formation initiale,6.5,13.0,9.5,10.5,12.5,7.5,9.92,Recalé,Aucune
+Michel,Axel,21,Homme,Formation initiale,6.5,6.0,,,9.5,9.0,,,
+Dupont,Sacha,19,Homme,Apprentissage,9.0,7.5,11.5,10.5,12.5,13.0,10.67,Admis,Aucune
+Lambert,Eva,21,Femme,Formation initiale,14.5,15.5,14.5,15.0,13.0,14.0,14.42,Admis,Bien
+Dupont,Hugo,19,Homme,Formation initiale,19.0,20.0,18.0,20.0,18.5,18.5,19.0,Admis,Excellent
+Guerin,Zoé,20,Femme,Formation initiale,10.0,5.0,6.0,6.0,4.0,7.0,6.33,Recalé,Aucune
+Andre,Martin,21,Homme,Formation initiale,19.5,18.0,18.5,20.0,20.0,18.0,19.0,Admis,Excellent
+Clement,Alice,19,Femme,Apprentissage,7.0,4.5,3.0,3.5,1.5,3.0,3.75,Recalé,Aucune
+Lopez,Julie,20,Femme,Apprentissage,12.0,14.0,15.5,10.0,13.5,10.5,12.58,Admis,Assez bien
+Roussel,Camille,19,Femme,Apprentissage,14.5,13.5,10.5,15.5,12.5,13.0,13.25,Admis,Assez bien
+Petit,Clara,21,Femme,Formation initiale,3.5,4.5,6.5,5.5,6.0,6.5,5.42,Recalé,Aucune
+Leroy,Romane,19,Femme,Formation initiale,8.5,5.5,3.5,8.0,5.5,8.0,6.5,Recalé,Aucune
+Robert,Clara,21,Femme,Formation initiale,11.0,10.5,11.0,14.0,14.0,10.5,11.83,Admis,Aucune
+Lopez,Théo,20,Homme,Formation initiale,,20.0,17.5,19.5,19.0,19.5,,,
+Roux,Lina,20,Femme,Formation initiale,11.5,10.5,9.5,11.0,12.5,12.5,11.25,Admis,Aucune
+Clement,Romane,20,Femme,Apprentissage,20.0,20.0,16.5,19.0,17.5,18.0,18.5,Admis,Excellent
+Clement,Ethan,20,Homme,Apprentissage,17.0,17.5,16.0,18.5,14.5,16.5,16.67,Admis,Très bien
+Lefebvre,Léa,20,Femme,Apprentissage,16.0,11.5,14.0,11.5,12.5,11.0,12.75,Admis,Assez bien
+Francois,Manon,20,Femme,Formation initiale,16.0,15.0,17.0,14.5,17.5,18.0,16.33,Admis,Très bien
+Henry,Axel,21,Homme,Formation initiale,,4.0,5.0,,,1.0,,,
+Girard,Enzo,21,Homme,Formation initiale,5.0,2.0,3.0,8.0,7.5,4.5,5.0,Recalé,Aucune
+Martinez,Ambre,21,Femme,Formation initiale,14.0,11.5,16.0,,,,,,
+Morel,Paul,21,Homme,Formation initiale,17.0,13.5,16.0,16.5,16.0,18.0,16.17,Admis,Très bien
+Chevalier,Louis,20,Homme,Formation initiale,8.0,9.0,6.5,9.0,10.5,6.0,8.17,Recalé,Aucune
+Robert,Axel,20,Homme,Formation initiale,10.5,14.5,12.0,15.0,11.5,15.0,13.08,Admis,Assez bien
+Michel,Eva,21,Femme,Apprentissage,,14.0,16.0,12.5,,,,,
+Garnier,Théo,20,Homme,Formation initiale,18.5,14.5,18.5,16.5,,13.0,,,
+Robert,Sacha,19,Homme,Apprentissage,12.0,10.5,12.0,14.0,13.0,13.0,12.42,Admis,Assez bien
+Chevalier,Lina,21,Femme,Formation initiale,10.0,11.0,8.5,11.5,11.5,11.0,10.58,Admis,Aucune
+Girard,Ambre,19,Femme,Formation initiale,11.0,10.5,13.5,9.5,9.0,8.5,10.33,Admis,Aucune
+Masson,Ambre,21,Femme,Formation initiale,8.5,8.5,9.0,10.5,11.0,10.5,9.67,Recalé,Aucune
+Bertrand,Arthur,20,Homme,Formation initiale,12.5,15.5,15.5,14.0,13.0,15.0,14.25,Admis,Bien
+Andre,Inès,19,Femme,Formation initiale,18.0,15.0,17.5,18.0,16.0,18.0,17.08,Admis,Très bien
+Fontaine,Mila,19,Femme,Formation initiale,8.5,13.5,13.5,10.5,11.5,6.5,10.67,Admis,Aucune
+Muller,Arthur,20,Homme,Apprentissage,6.0,7.5,6.0,9.0,11.5,5.5,7.58,Recalé,Aucune
+Masson,Jules,19,Homme,Formation initiale,6.0,8.0,10.5,5.5,8.0,11.0,8.17,Recalé,Aucune
+Martinez,Clara,19,Femme,Apprentissage,12.5,13.5,15.0,14.5,17.0,16.0,14.75,Admis,Bien
+Michel,Rose,20,Femme,Formation initiale,13.5,17.5,15.5,19.0,15.5,15.5,16.08,Admis,Très bien
+Francois,Tom,21,Homme,Formation initiale,6.5,7.0,6.5,2.5,6.5,4.0,5.5,Recalé,Aucune
+Perrin,Eva,20,Femme,Formation initiale,5.5,2.5,6.0,3.5,2.5,6.5,4.42,Recalé,Aucune
+Leroy,Alice,21,Femme,Formation initiale,13.5,12.0,16.0,12.5,13.5,13.5,13.5,Admis,Assez bien
+Faure,Lou,21,Femme,Apprentissage,5.0,7.0,5.5,5.5,8.5,4.5,6.0,Recalé,Aucune
+Mercier,Gabriel,21,Homme,Apprentissage,12.5,19.5,20.0,16.0,13.5,16.0,16.25,Admis,Très bien
+Vincent,Agathe,20,Femme,Apprentissage,8.5,8.5,7.0,10.0,10.0,6.0,8.33,Recalé,Aucune
+Martinez,Rose,20,Femme,Formation initiale,7.5,10.0,6.5,5.5,6.0,7.5,7.17,Recalé,Aucune
+Thomas,Axel,20,Homme,Formation initiale,15.0,18.5,17.5,20.0,18.0,20.0,18.17,Admis,Excellent
+Mathieu,Tom,19,Homme,Apprentissage,4.5,7.5,7.0,5.0,7.0,8.5,6.58,Recalé,Aucune
+Moreau,Robin,20,Homme,Formation initiale,8.0,5.5,8.5,7.0,8.0,8.5,7.58,Recalé,Aucune
+Vincent,Simon,20,Homme,Formation initiale,3.5,3.5,7.0,5.5,2.0,8.0,4.92,Recalé,Aucune
+Lambert,Théo,19,Homme,Formation initiale,6.5,4.5,3.5,7.5,6.5,10.0,6.42,Recalé,Aucune
+Dumont,Nathan,21,Homme,Apprentissage,5.0,5.0,4.0,6.0,5.5,6.5,5.33,Recalé,Aucune
+Blanc,Axel,19,Homme,Apprentissage,4.0,4.0,4.0,6.5,7.5,4.0,5.0,Recalé,Aucune
+Thomas,Simon,19,Homme,Apprentissage,6.0,7.5,6.5,8.5,2.5,5.0,6.0,Recalé,Aucune
+Garnier,Emma,19,Femme,Apprentissage,3.5,,3.0,3.0,4.5,7.0,,,
+Simon,Louis,21,Homme,Formation initiale,12.5,11.5,13.0,15.0,11.5,11.5,12.5,Admis,Assez bien
+Bertrand,Inès,21,Femme,Apprentissage,15.5,14.0,15.5,14.5,16.0,12.5,14.67,Admis,Bien
+Mathieu,Camille,21,Femme,Formation initiale,10.0,9.5,8.0,7.5,11.5,9.5,9.33,Recalé,Aucune
+Laurent,Sacha,19,Homme,Apprentissage,,,11.0,5.0,6.0,7.5,,,
+Bernard,Gabriel,21,Homme,Formation initiale,,12.5,13.0,,10.0,12.5,,,
+Bernard,Inès,20,Femme,Apprentissage,17.5,18.5,17.0,18.0,18.0,19.0,18.0,Admis,Excellent
+Perrin,Ambre,20,Femme,Formation initiale,18.5,14.5,13.0,19.0,19.5,15.5,16.67,Admis,Très bien
+Perrin,Jade,19,Femme,Formation initiale,1.5,5.0,6.5,8.0,5.5,4.0,5.08,Recalé,Aucune
+Bertrand,Simon,20,Homme,Formation initiale,5.0,7.0,6.5,5.0,10.5,10.0,7.33,Recalé,Aucune
+Clement,Nathan,21,Homme,Formation initiale,9.5,6.0,9.0,9.0,8.5,10.0,8.67,Recalé,Aucune
+Lambert,Gabriel,20,Homme,Formation initiale,9.0,9.0,9.0,8.5,4.5,8.0,8.0,Recalé,Aucune
+Dumont,Chloé,19,Femme,Apprentissage,12.0,10.5,16.0,16.0,15.5,13.5,13.92,Admis,Assez bien
+Perrin,Camille,20,Femme,Formation initiale,13.0,10.5,11.0,8.5,11.0,10.5,10.75,Admis,Aucune
+Vincent,Zoé,19,Femme,Apprentissage,2.5,4.5,4.5,8.0,6.5,5.0,5.17,Recalé,Aucune
+Morin,Lucas,21,Homme,Formation initiale,10.0,10.0,9.5,8.0,9.5,8.5,9.25,Recalé,Aucune
+Mathieu,Hugo,21,Homme,Apprentissage,10.0,13.0,13.0,9.0,12.0,14.0,11.83,Admis,Aucune
+Guerin,Rose,19,Femme,Formation initiale,7.5,7.5,5.5,4.0,3.5,6.0,5.67,Recalé,Aucune
+Nicolas,Simon,20,Homme,Apprentissage,17.5,19.0,19.0,16.5,14.5,16.5,17.17,Admis,Très bien
+Dupont,Tom,21,Homme,Formation initiale,5.0,4.5,4.0,5.5,4.0,3.5,4.42,Recalé,Aucune
+Girard,Nolan,21,Homme,Formation initiale,19.0,17.5,19.0,19.0,16.5,17.5,18.08,Admis,Excellent
+Michel,Paul,21,Homme,Apprentissage,8.0,3.5,1.5,2.0,5.5,5.5,4.33,Recalé,Aucune
+Nicolas,Romane,20,Femme,Formation initiale,17.0,19.5,12.5,18.0,20.0,,,,
+Bertrand,Emma,19,Femme,Formation initiale,17.5,16.5,16.5,17.5,20.0,20.0,18.0,Admis,Excellent
+Perrin,Maël,21,Homme,Apprentissage,18.5,20.0,19.0,20.0,19.0,19.5,19.33,Admis,Excellent
+Lopez,Nathan,20,Homme,Apprentissage,17.0,20.0,18.0,15.0,18.0,16.0,17.33,Admis,Très bien
+Muller,Louise,19,Femme,Formation initiale,15.0,17.5,16.0,16.5,16.0,16.5,16.25,Admis,Très bien
+Rousseau,Lina,19,Femme,Formation initiale,14.5,10.5,15.0,12.0,11.5,14.0,12.92,Admis,Assez bien
+Andre,Sarah,20,Femme,Apprentissage,16.0,15.0,17.5,13.5,15.5,15.0,15.42,Admis,Bien
+Thomas,Zoé,21,Femme,Apprentissage,6.0,6.5,4.5,7.5,6.0,2.5,5.5,Recalé,Aucune
+Robert,Jade,20,Femme,Apprentissage,9.0,12.5,12.0,12.0,12.5,12.5,11.75,Admis,Aucune
+Rousseau,Zoé,20,Femme,Formation initiale,13.5,10.0,10.0,10.0,12.5,14.0,11.67,Admis,Aucune
+Morel,Romane,21,Femme,Apprentissage,16.5,13.0,14.0,16.0,16.5,16.5,15.42,Admis,Bien
